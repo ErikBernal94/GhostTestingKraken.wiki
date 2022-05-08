@@ -2,10 +2,10 @@
 
 Integrantes:
 
-- Lizeth Carolina López
-- Erik Daniel Bernal
-- Jeyson Andrés Vega
-- Zaray Viviana Rey
+- Lizeth Carolina López (lc.lopezs12@uniandes.edu.co)
+- Erik Daniel Bernal (ed.bernalc1@uniandes.edu.co)
+- Jeyson Andrés Vega (ja.vegar1@uniandes.edu.co)
+- Zaray Viviana Rey (z.rey@uniandes.edu.co)
 
 
 ### Los pros y contras de Kraken se encuentran en la siguiente página:
