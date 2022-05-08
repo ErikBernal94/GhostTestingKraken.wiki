@@ -10,4 +10,4 @@ Integrantes:
 
 ### Los pros y contras de Kraken se encuentran en la siguiente página:
 
-- [PROS y CONTRAS de Kraken](PROS y CONTRAS de Kraken)
+[PROS y CONTRAS de Kraken](PROS_y_CONTRAS_de_Kraken)
