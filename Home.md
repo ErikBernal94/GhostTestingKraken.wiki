@@ -1,6 +1,6 @@
 ## Repositorio con pruebas e2e de la aplicación Ghost (versión 4.41.3) con la herramienta de pruebas Kraken
 
-###Integrantes:
+### Integrantes:
 
 - Lizeth Carolina López (lc.lopezs12@uniandes.edu.co)
 - Erik Daniel Bernal (ed.bernalc1@uniandes.edu.co)
@@ -11,3 +11,7 @@
 ### Los pros y contras de Kraken se encuentran en la siguiente página:
 
 [PROS y CONTRAS de Kraken](PROS_y_CONTRAS_de_Kraken)
+
+
+### Repositorio de Cypress
+https://github.com/VivianaReyV/Ghost_Cypress
