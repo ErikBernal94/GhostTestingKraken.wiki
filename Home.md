@@ -12,6 +12,9 @@
 
 [PROS y CONTRAS de Kraken](PROS_y_CONTRAS_de_Kraken)
 
+### Los pros y contras de resemble
+
+[PROS y CONTRAS de resemble](PROS_y_CONTRAS_de_Resemble)
 
 ### Repositorio de Cypress
 https://github.com/VivianaReyV/Ghost_Cypress
