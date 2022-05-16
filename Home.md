@@ -14,7 +14,7 @@
 
 ### Los pros y contras de resemble
 
-[PROS y CONTRAS de Resemble](PROS_y_CONTRAS_de_Resemble)
+[PROS y CONTRAS de Resemble](https://github.com/ErikBernal94/GhostTestingKraken/wiki/PROS-y-CONTRAS-de-Resemble)
 
 ### Repositorio de Cypress
 https://github.com/VivianaReyV/Ghost_Cypress
